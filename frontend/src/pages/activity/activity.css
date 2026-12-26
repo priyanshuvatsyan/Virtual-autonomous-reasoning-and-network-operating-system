@@ -1,0 +1,5 @@
+/*
+ * activity.css — Styles for the Activity page.
+ * Constrains the activity feed container to a readable single-column width.
+ */
+.activity-page { max-width: 760px; }

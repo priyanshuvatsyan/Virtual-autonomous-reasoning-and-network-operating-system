@@ -1,0 +1,8 @@
+/*
+ * systems.css — Styles for the Systems page details card.
+ * Formats the definition list of VM metadata rows.
+ */
+.system-details { display: grid; gap: 12px; margin: 0; }
+.system-details div { display: flex; justify-content: space-between; }
+.system-details dt { color: var(--muted); }
+.system-details dd { margin: 0; }

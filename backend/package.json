@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node --env-file=.env server.js",
-    "dev": "node --watch --env-file=.env server.js"
+    "start": "node --use-system-ca --env-file=.env server.js",
+    "dev": "node --watch --use-system-ca --env-file=.env server.js"
   }
 }

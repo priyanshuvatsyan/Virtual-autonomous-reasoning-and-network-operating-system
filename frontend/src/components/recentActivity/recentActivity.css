@@ -1,0 +1,28 @@
+/*
+ * recentActivity.css — Styles for the RecentActivity list card.
+ * Formats each activity row, green checkmark badge, monospace source tag, and
+ * right-aligned timestamp.
+ */
+.activity-list { display: grid; gap: 15px; }
+.activity-list li { display: flex; align-items: flex-start; gap: 11px; }
+
+.activity-check {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  color: var(--green);
+  background: var(--green-soft);
+  border-radius: 4px;
+}
+
+.activity-source { color: var(--muted); font: 11px/1.6 var(--mono); }
+
+.activity-time {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+}

@@ -1,0 +1,15 @@
+/*
+ * automations.css — Styles for the Automations page empty state.
+ * Centers the icon, heading, and helper message inside the card.
+ */
+.automations-empty {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 48px 18px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.automations-empty svg { color: var(--accent); }
+.automations-empty .card-title { color: var(--text); }

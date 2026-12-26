@@ -1,0 +1,16 @@
+/*
+ * commandCenter.css — Styles for the CommandCenter page.
+ * Visually hides the page's h1 heading while keeping it accessible to screen
+ * readers.
+ */
+/* The design has no visible title here; keep one for screen readers. */
+.command-center { position: relative; }
+
+.command-center-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -1,0 +1,138 @@
+/*
+ * commandBar.css — Styles for the CommandBar input, chat and suggestion chips.
+ * Defines the command bar container, focus highlight, keyboard shortcut badge,
+ * action buttons, status notice, conversation bubbles, and responsive layout.
+ */
+.command-bar {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 17px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.command-bar:focus-within { border-color: var(--accent); }
+
+.command-bar input {
+  flex: 1;
+  min-width: 0;
+  padding: 4px 0;
+  font-size: 16px;
+  background: none;
+  border: 0;
+  outline: 0;
+}
+
+.command-bar input::placeholder { color: var(--muted); opacity: 1; }
+
+.command-bar kbd {
+  padding: 2px 7px;
+  color: var(--muted);
+  font: 11px var(--mono);
+  white-space: nowrap;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.command-logo, .command-btn {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+}
+
+.command-logo, .command-send { color: var(--accent); background: var(--accent-soft); }
+.command-logo { width: 31px; height: 31px; }
+.command-btn:not(.command-send) { color: var(--text-2); background: var(--surface-2); }
+.command-btn:hover { color: var(--accent); }
+
+.command-notice {
+  min-height: 21px;
+  margin: 6px 2px;
+  color: var(--amber);
+  font-size: 13px;
+}
+
+.command-btn:disabled { opacity: 0.5; cursor: default; }
+.command-btn.command-listening { color: #fff; background: #dc2626; }
+.chat-actions { display: flex; gap: 16px; }
+
+/* Conversation */
+.chat { margin-bottom: 26px; }
+
+.chat-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.chat-message { max-width: 85%; }
+.chat-user { align-self: flex-end; }
+.chat-assistant { align-self: flex-start; }
+
+.chat-message p {
+  padding: 9px 13px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: var(--surface-2);
+  border-radius: 10px;
+}
+
+.chat-user p { background: var(--accent-soft); }
+.chat-author { display: block; margin-bottom: 3px; color: var(--muted); font-size: 12px; }
+.chat-user .chat-author { text-align: right; }
+.chat-thinking { color: var(--muted); }
+
+.chat-clear { padding: 0; color: var(--accent); font-size: 13px; background: none; border: 0; }
+.chat-clear:disabled { opacity: 0.5; cursor: default; }
+
+.chat-json { margin-bottom: 26px; }
+
+.chat-json-badge {
+  padding: 2px 9px;
+  color: var(--accent);
+  font: 12px var(--mono);
+  background: var(--accent-soft);
+  border-radius: 999px;
+}
+
+.chat-json-pre {
+  margin: 0;
+  padding: 12px 14px;
+  overflow-x: auto;
+  color: var(--text-2);
+  font: 12px/1.6 var(--mono);
+  background: var(--surface-2);
+  border-radius: 8px;
+}
+
+.command-suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 14px 0 34px;
+}
+
+.command-suggestions button {
+  padding: 5px 13px;
+  color: var(--text-2);
+  font-size: 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.command-suggestions button:hover { color: var(--accent); border-color: var(--accent); }
+
+@media (max-width: 800px) {
+  .command-bar { gap: 9px; padding: 11px; }
+  .command-bar kbd, .command-logo { display: none; }
+}

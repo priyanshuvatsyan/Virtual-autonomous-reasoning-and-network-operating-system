@@ -1,3 +1,8 @@
+/**
+ * server.js — Backend HTTP server entry point.
+ * Starts the Node.js HTTP server on 127.0.0.1, delegates API requests to
+ * handleApi, and returns JSON 404/500 responses for unmatched or failed routes.
+ */
 import { createServer } from 'node:http';
 import { handleApi } from './api.js';
 

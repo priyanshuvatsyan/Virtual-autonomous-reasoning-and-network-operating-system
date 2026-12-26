@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "id": "system",
+      "name": "System & VM Health",
+      "description": "Checking VM health, CPU, memory, disk usage, uptime, or OS status.",
+      "actions": ["check_vm_health", "check_uptime", "check_resources"],
+      "examples": ["Check VM health", "How much memory is free?", "What is the server uptime?"]
+    },
+    {
+      "id": "docker",
+      "name": "Docker Containers",
+      "description": "Listing, inspecting, starting, stopping, or checking logs of Docker containers.",
+      "actions": ["list_containers", "inspect_container", "container_logs", "restart_container"],
+      "examples": ["Show running Docker containers", "Restart the nginx container"]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes Cluster",
+      "description": "Listing pods, deployments, services, or checking Kubernetes cluster status.",
+      "actions": ["list_pods", "describe_pod", "list_deployments", "cluster_status"],
+      "examples": ["List Kubernetes pods", "Check failing pods in default namespace"]
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "description": "Drafting, sending, reading, or searching emails.",
+      "actions": ["send_email", "draft_email", "check_inbox"],
+      "examples": ["Send an email to the team", "Draft a status update email"]
+    },
+    {
+      "id": "calendar",
+      "name": "Calendar & Reminders",
+      "description": "Creating calendar events, setting reminders, or checking upcoming schedules.",
+      "actions": ["create_event", "create_reminder", "list_events"],
+      "examples": ["Create a calendar event", "Remind me about standup at 10 AM"]
+    },
+    {
+      "id": "automation",
+      "name": "Automations & Schedules",
+      "description": "Creating, listing, or running scheduled tasks and automated workflows.",
+      "actions": ["create_automation", "list_automations", "run_automation"],
+      "examples": ["Schedule a daily VM health check", "Show my automations"]
+    },
+    {
+      "id": "general_chat",
+      "name": "General Chat",
+      "description": "General questions, greetings, explanations, or anything that does not fit another category.",
+      "actions": ["answer_question", "small_talk"],
+      "examples": ["Hello", "What is the capital of France?", "Explain how Kubernetes works"]
+    }
+  ]
+}

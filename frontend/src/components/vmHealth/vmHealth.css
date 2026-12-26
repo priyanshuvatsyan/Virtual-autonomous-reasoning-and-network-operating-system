@@ -1,0 +1,28 @@
+/*
+ * vmHealth.css — Styles for the VmHealth card and SVG ring gauges.
+ * Arranges the three metric gauges in a grid and styles their tracks, labels,
+ * and uptime footer bar.
+ */
+.vm-gauges { display: grid; grid-template-columns: repeat(3, 1fr); }
+
+.vm-gauge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.vm-gauge svg { width: 50px; height: 50px; }
+.vm-gauge circle { fill: none; stroke-width: 3; }
+.vm-gauge .vm-track { stroke: var(--border); }
+.vm-value { margin-top: 5px; font: 12px/1.5 var(--mono); }
+.vm-label { color: var(--muted); font-size: 12px; }
+
+.vm-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 14px;
+  padding-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+}

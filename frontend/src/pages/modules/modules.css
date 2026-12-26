@@ -1,0 +1,7 @@
+/*
+ * modules.css — Styles for the Modules page cards.
+ * Aligns each module's icon with its title and styles the description text.
+ */
+.module-name { display: flex; align-items: center; gap: 10px; }
+.module-name svg { color: var(--accent); }
+.module-description { color: var(--text-2); }

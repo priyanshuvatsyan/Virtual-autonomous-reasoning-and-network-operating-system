@@ -1,0 +1,32 @@
+/*
+ * settings.css — Styles for the Settings page.
+ * Sets the page width, settings row layout, and active theme button highlight.
+ */
+.settings-page { max-width: 760px; }
+
+.settings-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.theme-options { display: flex; gap: 8px; }
+
+.theme-options button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  color: var(--text-2);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.theme-options button[aria-pressed='true'] {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}

@@ -1,5 +1,23 @@
+<!--
+  index.html — Single-page application HTML shell.
+  Loads the React root, sets the page title, and applies the saved light/dark
+  theme from localStorage before first paint to prevent a theme flash.
+-->
 <!doctype html>
-<html lang="en">
-  <head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Project</title></head>
-  <body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VARNA</title>
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        if (localStorage.getItem('varna-theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch { /* storage unavailable: stay on dark */ }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
